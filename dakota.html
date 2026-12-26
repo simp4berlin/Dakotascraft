@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dakota Craft: native resin lamps and wreaths</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#2a1f3d;--panel:#372a4f;--ink:#f8efe3;--soft:#cbbdd8;--amber:#ffb547;--teal:#4fc4b5;--leaf:#8fbf6a;--glow:1}
+body.off{--bg:#ece8f1;--panel:#fff;--ink:#2a1f3d;--soft:#5e5070;--glow:0}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;transition:background .6s,color .6s}
+h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.4rem,7vw,4.6rem)}
+h2{font-size:2rem;margin-bottom:.4rem}
+.wrap{max-width:1050px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;padding:20px 0}
+a{color:inherit}
+nav a{text-decoration:none;margin-left:16px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;padding:40px 0 80px}
+.lead{color:var(--soft);margin:18px 0 26px;max-width:34em}
+button{font:600 1rem Figtree,sans-serif;background:var(--amber);color:#2a1f3d;border:0;border-radius:40px;padding:13px 24px;cursor:pointer}
+.lamp{position:relative;height:360px}
+.halo{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,#ffb547aa,transparent 62%);opacity:var(--glow)}
+.orb{position:absolute;left:50%;top:40px;width:210px;height:240px;margin-left:-105px;border-radius:50% 50% 46% 46%;background:linear-gradient(160deg,#4fc4b5,#2d6f8f 45%,#c4628f);filter:brightness(calc(.65 + var(--glow)*.55));box-shadow:0 0 calc(var(--glow)*60px) #ffb547;transition:.6s}
+.base{position:absolute;left:50%;top:272px;width:150px;height:38px;margin-left:-75px;background:#8a5a36;border-radius:8px 8px 20px 20px}
+section{padding:40px 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 18px;margin-top:26px}
+.slot{aspect-ratio:3/4;border:2px dashed var(--teal);border-radius:200px 200px 14px 14px;background:var(--panel);display:grid;place-items:center;overflow:hidden;color:var(--soft)}
+.round{grid-template-columns:repeat(2,1fr);max-width:700px;margin-left:auto;margin-right:auto}
+.round .slot{aspect-ratio:1;border-radius:50%;border:8px dotted var(--leaf)}
+.slot img{width:100%;height:100%;object-fit:cover}
+figcaption{text-align:center;margin-top:10px}
+figcaption b{display:block;color:var(--amber);font-size:1.2rem}
+body.off figcaption b{color:#8a4b00}
+.box{background:var(--panel);border-radius:28px;padding:34px;margin:30px 0}
+.custom{text-align:center;border:2px solid var(--amber)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+address{font-style:normal}
+footer{padding:30px 0;color:var(--soft);text-align:center}
+@media(max-width:760px){
+.hero,.contact{grid-template-columns:1fr}
+.grid{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+<strong>Dakota Craft</strong>
+<div><a href="#lamps">Lamps</a><a href="#wreaths">Wreaths</a><a href="#custom">Custom</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+<div>
+<h1>Native resin lamps and wreaths, made by hand</h1>
+<p class="lead">Dakota Craft makes pieces for cosy corners, front doors and gifts people remember.</p>
+<button id="switch">Switch the lamps off</button>
+</div>
+<div class="lamp"><div class="halo"></div><div class="orb"></div><div class="base"></div></div>
+</header>
+
+<section id="lamps">
+<h2>Native resin lamps</h2>
+<p>Each pour swirls differently, so no two are alike.</p>
+<div class="grid">
+<figure><div class="slot"><img src="rose2.png" alt="Eternal Rose Lamp" onerror="this.replaceWith(this.alt)"></div><figcaption>Eternal Rose Lamp. <b>$60</b></figcaption></figure>
+<figure><div class="slot"><img src="wolf.png" alt="resin lamp 1" onerror="this.replaceWith(this.alt)"></div><figcaption>Howling Wolf Aurora Borealis Resin Lamp.<b>$70</b></figcaption></figure>
+<figure><div class="slot"><img src="wonder.png" alt="resin lamp 2" onerror="this.replaceWith(this.alt)"></div><figcaption>Christmas Wonderland Resin Lamp.<b>$60</b></figcaption></figure>
+<figure><div class="slot"><img src="rose.png" alt="resin lamp 3" onerror="this.replaceWith(this.alt)"></div><figcaption>infinity rose lamp.<b>$60</b></figcaption></figure>
+<figure><div class="slot"><img src="woodland.png" alt="Lamp photo 4" onerror="this.replaceWith(this.alt)"></div><figcaption>Woodland resin lamp.<b>$75</b></figcaption></figure>
+<figure><div class="slot"><img src="wildlife.png" alt="Lamp photo 5" onerror="this.replaceWith(this.alt)"></div><figcaption>Wildlife resin lamp.<b>$75</b></figcaption></figure>
+<figure><div class="slot"><img src="wolf.png" alt="Lamp photo 7" onerror="this.replaceWith(this.alt)"></div><figcaption>Native resin lamp.<b>$50</b></figcaption></figure>
+<figure><div class="slot"><img src="native.png" alt="Lamp photo 8" onerror="this.replaceWith(this.alt)"></div><figcaption>Native resin lamp.<b>$50</b></figcaption></figure>
+</div>
+</section>
+
+<section id="wreaths">
+<h2>Native wreaths</h2>
+<p>Made to welcome guests, season after season.</p>
+<div class="grid round">
+<figure><div class="slot"><img src="wreath1.png" alt="Wreath photo 1" onerror="this.replaceWith(this.alt)"></div><figcaption>    Rustic Western Boho Cow Skull Wreath<b>$60</b></figcaption></figure>
+<figure><div class="slot"><img src="wreath2.png" alt="Wreath photo 2" onerror="this.replaceWith(this.alt)"></div><figcaption>Wreath name 2<b>$50</b></figcaption></figure>
+</div>
+</section>
+
+<section id="custom" class="box custom">
+<h2>Made just for you</h2>
+<p>Have an idea in mind? Choose your colours, flowers, size or a name to include. Send us a photo or a short description, and we will talk through the design, price and timing with you.</p>
+</section>
+
+<section id="contact" class="box contact">
+<div>
+<h2>Say hello</h2>
+<p>Message us to order or ask about a custom piece.</p>
+</div>
+<address>
+<p><b>Address:</b> </p>
+<p><b>Phone</b> +1 231 352 0534</p>
+<p><b>Whatsapp</b> +15485901883
+<p><b>Email:</b> bibo71675@gmail.com</p>
+<p><b>TikTok:</b> <a href="www.tiktok.com/@dakotacraftsonline">@dakotacraftsonline</a></p>
+</address>
+</section>
+
+<footer>© 2027 Dakota Craft. Handmade with care.</footer>
+</div>
+
+<script>
+const b = document.getElementById('switch');
+b.onclick = () => {
+  const off = document.body.classList.toggle('off');
+  b.textContent = 'Switch the lamps ' + (off ? 'on' : 'off');
+};
+</script>
+</body>
+</html>
